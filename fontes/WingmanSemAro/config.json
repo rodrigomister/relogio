@@ -1,0 +1,423 @@
+{
+ "nome": "Wingman sem aro",
+ "slug": "WingmanSemAro",
+ "revisao": 1,
+ "tamanhos": [
+  48
+ ],
+ "fundo": [
+  {
+   "img": "mostrador_limpo.png",
+   "centro": [
+    347.5,
+    358
+   ],
+   "escala": 0.708
+  }
+ ],
+ "ponteiros": {
+  "hora": {
+   "img": "horas.png",
+   "centro": [
+    49,
+    218
+   ],
+   "comprimento": 130.27
+  },
+  "minuto": {
+   "img": "minutos.png",
+   "centro": [
+    35.5,
+    271.5
+   ],
+   "comprimento": 186.91,
+   "pino": 12.04,
+   "pino_cor": "preto"
+  }
+ },
+ "paginas": [
+  [
+   {
+    "tipo": "imagem",
+    "img": "caixa_time.png",
+    "escala": 0.708,
+    "x": 98.8,
+    "y": 316.5
+   },
+   {
+    "tipo": "hora",
+    "x": 179.5,
+    "y": 368.9,
+    "altura": 35.4,
+    "largura": 21.95,
+    "traco": 4.96,
+    "cor": [
+     36,
+     40,
+     32
+    ],
+    "estilo": "cheio",
+    "zero": false,
+    "alinhar": "RIGHT",
+    "espaco": 1
+   },
+   {
+    "tipo": "barra",
+    "x": 235.4,
+    "y": 378.8,
+    "largura": 4.6,
+    "altura": 4.6,
+    "cor": [
+     36,
+     40,
+     32
+    ]
+   },
+   {
+    "tipo": "barra",
+    "x": 234.3,
+    "y": 392.9,
+    "largura": 4.6,
+    "altura": 4.6,
+    "cor": [
+     36,
+     40,
+     32
+    ]
+   },
+   {
+    "tipo": "minuto",
+    "x": 244.6,
+    "y": 368.9,
+    "altura": 35.4,
+    "largura": 21.95,
+    "traco": 4.96,
+    "cor": [
+     36,
+     40,
+     32
+    ],
+    "estilo": "cheio",
+    "espaco": 1
+   },
+   {
+    "tipo": "am_pm",
+    "letras": {
+     "am": "A",
+     "pm": "P"
+    },
+    "x": 145.5,
+    "y": 371.0,
+    "altura": 14.16,
+    "cor": [
+     36,
+     40,
+     32
+    ]
+   }
+  ],
+  [
+   {
+    "tipo": "imagem",
+    "img": "caixa_date.png",
+    "escala": 0.708,
+    "x": 173.8,
+    "y": 316.5
+   },
+   {
+    "tipo": "dia",
+    "x": 168.1,
+    "y": 370.3,
+    "altura": 32.57,
+    "largura": 19.82,
+    "traco": 4.56,
+    "cor": [
+     36,
+     40,
+     32
+    ],
+    "estilo": "cheio"
+   },
+   {
+    "tipo": "barra",
+    "x": 221.9,
+    "y": 370.3,
+    "largura": 2,
+    "altura": 32.57,
+    "cor": [
+     36,
+     40,
+     32
+    ]
+   },
+   {
+    "tipo": "semana",
+    "x": 231.9,
+    "y": 370.3,
+    "altura": 32.57,
+    "largura": 18.41,
+    "traco": 4.56,
+    "cor": [
+     36,
+     40,
+     32
+    ]
+   }
+  ],
+  [
+   {
+    "tipo": "bateria",
+    "x": 200.70000000000002,
+    "y": 369.6,
+    "w": 127.4,
+    "altura": 32.57,
+    "largura": 19.12,
+    "traco": 4.53,
+    "cor": [
+     36,
+     40,
+     32
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "BATT",
+    "x": 138.4,
+    "y": 380.2,
+    "altura": 12.04,
+    "cor": [
+     36,
+     40,
+     32
+    ],
+    "negrito": true
+   }
+  ],
+  [
+   {
+    "tipo": "passos",
+    "x": 200.70000000000002,
+    "y": 369.6,
+    "w": 127.4,
+    "altura": 32.57,
+    "largura": 19.12,
+    "traco": 4.53,
+    "cor": [
+     36,
+     40,
+     32
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "STEPS",
+    "x": 138.4,
+    "y": 380.2,
+    "altura": 12.04,
+    "cor": [
+     36,
+     40,
+     32
+    ],
+    "negrito": true
+   }
+  ],
+  [
+   {
+    "tipo": "batimentos",
+    "x": 200.70000000000002,
+    "y": 369.6,
+    "w": 127.4,
+    "altura": 32.57,
+    "largura": 19.12,
+    "traco": 4.53,
+    "cor": [
+     36,
+     40,
+     32
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "BPM",
+    "x": 138.4,
+    "y": 380.2,
+    "altura": 12.04,
+    "cor": [
+     36,
+     40,
+     32
+    ],
+    "negrito": true
+   }
+  ]
+ ],
+ "toque": [
+  114.3,
+  351.2,
+  254.88,
+  70.8
+ ],
+ "barra_segundos": {
+  "camada": "mostrador_limpo.png",
+  "quadros": [
+   "seg00.png",
+   "seg01.png",
+   "seg02.png",
+   "seg03.png",
+   "seg04.png",
+   "seg05.png",
+   "seg06.png",
+   "seg07.png",
+   "seg08.png",
+   "seg09.png",
+   "seg10.png",
+   "seg11.png",
+   "seg12.png",
+   "seg13.png",
+   "seg14.png",
+   "seg15.png",
+   "seg16.png",
+   "seg17.png",
+   "seg18.png",
+   "seg19.png",
+   "seg20.png",
+   "seg21.png",
+   "seg22.png",
+   "seg23.png",
+   "seg24.png",
+   "seg25.png",
+   "seg26.png",
+   "seg27.png",
+   "seg28.png",
+   "seg29.png",
+   "seg30.png",
+   "seg31.png",
+   "seg32.png",
+   "seg33.png",
+   "seg34.png",
+   "seg35.png",
+   "seg36.png",
+   "seg37.png",
+   "seg38.png",
+   "seg39.png",
+   "seg40.png",
+   "seg41.png",
+   "seg42.png",
+   "seg43.png",
+   "seg44.png",
+   "seg45.png",
+   "seg46.png",
+   "seg47.png",
+   "seg48.png",
+   "seg49.png",
+   "seg50.png",
+   "seg51.png",
+   "seg52.png",
+   "seg53.png",
+   "seg54.png",
+   "seg55.png",
+   "seg56.png",
+   "seg57.png",
+   "seg58.png",
+   "seg59.png"
+  ],
+  "area": [
+   79,
+   128,
+   145,
+   145
+  ],
+  "mapa": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59
+  ]
+ },
+ "aod": {
+  "mascara": "claro",
+  "cor": [
+   74,
+   78,
+   72
+  ],
+  "raio_min": 186.91,
+  "raio_max": 234.3,
+  "excluir": [
+   [
+    117.9,
+    354.7,
+    247.8,
+    65.14
+   ],
+   [
+    179.5,
+    459.5,
+    121.78,
+    21.24
+   ]
+  ]
+ },
+ "previa": {
+  "h": 10,
+  "m": 8,
+  "s": 48
+ }
+}
