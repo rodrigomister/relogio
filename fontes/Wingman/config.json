@@ -1,7 +1,7 @@
 {
  "nome": "Wingman",
  "slug": "Wingman",
- "revisao": 1,
+ "revisao": 2,
  "tamanhos": [
   48
  ],
@@ -54,11 +54,11 @@
    },
    {
     "tipo": "hora",
-    "x": 198.8,
-    "y": 327.6,
-    "altura": 24.07,
-    "largura": 14.93,
-    "traco": 3.37,
+    "x": 179.6,
+    "y": 328.1,
+    "altura": 23.11,
+    "largura": 13.0,
+    "traco": 3.18,
     "cor": [
      36,
      40,
@@ -66,12 +66,11 @@
     ],
     "estilo": "cheio",
     "zero": false,
-    "alinhar": "RIGHT",
-    "espaco": 1
+    "alinhar": "RIGHT"
    },
    {
     "tipo": "barra",
-    "x": 236.9,
+    "x": 213.8,
     "y": 334.4,
     "largura": 3.13,
     "altura": 3.13,
@@ -83,8 +82,8 @@
    },
    {
     "tipo": "barra",
-    "x": 236.1,
-    "y": 344.0,
+    "x": 213.0,
+    "y": 343.5,
     "largura": 3.13,
     "altura": 3.13,
     "cor": [
@@ -95,18 +94,17 @@
    },
    {
     "tipo": "minuto",
-    "x": 243.1,
-    "y": 327.6,
-    "altura": 24.07,
-    "largura": 14.93,
-    "traco": 3.37,
+    "x": 218.6,
+    "y": 328.1,
+    "altura": 23.11,
+    "largura": 13.0,
+    "traco": 3.18,
     "cor": [
      36,
      40,
      32
     ],
-    "estilo": "cheio",
-    "espaco": 1
+    "estilo": "cheio"
    },
    {
     "tipo": "am_pm",
@@ -114,9 +112,34 @@
      "am": "A",
      "pm": "P"
     },
-    "x": 175.7,
-    "y": 329.1,
-    "altura": 9.63,
+    "x": 168.5,
+    "y": 328.1,
+    "altura": 9.15,
+    "cor": [
+     36,
+     40,
+     32
+    ]
+   },
+   {
+    "tipo": "barra",
+    "x": 254.2,
+    "y": 328.1,
+    "largura": 1.44,
+    "altura": 23.11,
+    "cor": [
+     36,
+     40,
+     32
+    ]
+   },
+   {
+    "tipo": "semana",
+    "x": 259.0,
+    "y": 328.1,
+    "altura": 23.11,
+    "largura": 12.04,
+    "traco": 3.18,
     "cor": [
      36,
      40,
@@ -134,11 +157,11 @@
    },
    {
     "tipo": "dia",
-    "x": 191.1,
-    "y": 328.6,
-    "altura": 22.15,
-    "largura": 13.48,
-    "traco": 3.1,
+    "x": 179.6,
+    "y": 328.1,
+    "altura": 23.11,
+    "largura": 13.0,
+    "traco": 3.18,
     "cor": [
      36,
      40,
@@ -148,10 +171,36 @@
    },
    {
     "tipo": "barra",
-    "x": 227.7,
-    "y": 328.6,
-    "largura": 2,
-    "altura": 22.15,
+    "x": 210.9,
+    "y": 338.2,
+    "largura": 5.78,
+    "altura": 2.89,
+    "cor": [
+     36,
+     40,
+     32
+    ]
+   },
+   {
+    "tipo": "mes",
+    "x": 218.6,
+    "y": 328.1,
+    "altura": 23.11,
+    "largura": 13.0,
+    "traco": 3.18,
+    "cor": [
+     36,
+     40,
+     32
+    ],
+    "estilo": "cheio"
+   },
+   {
+    "tipo": "barra",
+    "x": 254.2,
+    "y": 328.1,
+    "largura": 1.44,
+    "altura": 23.11,
     "cor": [
      36,
      40,
@@ -160,11 +209,11 @@
    },
    {
     "tipo": "semana",
-    "x": 234.5,
-    "y": 328.6,
-    "altura": 22.15,
-    "largura": 12.52,
-    "traco": 3.1,
+    "x": 259.0,
+    "y": 328.1,
+    "altura": 23.11,
+    "largura": 12.04,
+    "traco": 3.18,
     "cor": [
      36,
      40,
@@ -424,8 +473,9 @@
   ]
  },
  "previa": {
-  "h": 10,
-  "m": 8,
-  "s": 48
+  "h": 14,
+  "m": 40,
+  "s": 48,
+  "h24": true
  }
 }
