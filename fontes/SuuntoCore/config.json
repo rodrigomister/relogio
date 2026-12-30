@@ -1,0 +1,645 @@
+{
+ "nome": "Suunto Core",
+ "slug": "SuuntoCore",
+ "revisao": 1,
+ "tamanhos": [
+  48
+ ],
+ "fundo": [
+  {
+   "img": "mostrador_limpo.png",
+   "centro": [
+    359,
+    366
+   ],
+   "escala": 0.6625
+  }
+ ],
+ "paginas": [
+  [
+   {
+    "tipo": "hora",
+    "x": 141.3,
+    "y": 190.3,
+    "altura": 84.8,
+    "estilo": "bloco",
+    "largura_rel": 0.82,
+    "espaco": 7.95,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "barra",
+    "x": 237.0,
+    "y": 215.5,
+    "largura": 10.93,
+    "altura": 11.26,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "barra",
+    "x": 237.0,
+    "y": 240.0,
+    "largura": 10.93,
+    "altura": 11.26,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "minuto",
+    "x": 256.6,
+    "y": 190.3,
+    "altura": 84.8,
+    "estilo": "bloco",
+    "largura_rel": 0.82,
+    "espaco": 7.95,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "lcd",
+    "x": 143.9,
+    "y": 143.9,
+    "altura": 34.45,
+    "estilo": "bloco",
+    "largura_rel": 0.95,
+    "cor": [
+     205,
+     205,
+     205
+    ],
+    "texto": "Step"
+   },
+   {
+    "tipo": "passos",
+    "x": 220.8,
+    "y": 143.9,
+    "altura": 34.45,
+    "estilo": "bloco",
+    "largura_rel": 0.95,
+    "cor": [
+     205,
+     205,
+     205
+    ],
+    "w": 129.85,
+    "alinhar": "RIGHT",
+    "espaco": 3.97
+   }
+  ],
+  [
+   {
+    "tipo": "hora",
+    "x": 141.3,
+    "y": 190.3,
+    "altura": 84.8,
+    "estilo": "bloco",
+    "largura_rel": 0.82,
+    "espaco": 7.95,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "barra",
+    "x": 237.0,
+    "y": 215.5,
+    "largura": 10.93,
+    "altura": 11.26,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "barra",
+    "x": 237.0,
+    "y": 240.0,
+    "largura": 10.93,
+    "altura": 11.26,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "minuto",
+    "x": 256.6,
+    "y": 190.3,
+    "altura": 84.8,
+    "estilo": "bloco",
+    "largura_rel": 0.82,
+    "espaco": 7.95,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "semana",
+    "x": 143.9,
+    "y": 143.9,
+    "altura": 34.45,
+    "estilo": "bloco",
+    "largura_rel": 0.95,
+    "cor": [
+     205,
+     205,
+     205
+    ],
+    "alinhar": "RIGHT"
+   },
+   {
+    "tipo": "dia",
+    "x": 229.4,
+    "y": 143.9,
+    "altura": 34.45,
+    "estilo": "bloco",
+    "largura_rel": 0.95,
+    "cor": [
+     205,
+     205,
+     205
+    ],
+    "espaco": 3.97
+   },
+   {
+    "tipo": "barra",
+    "x": 277.1,
+    "y": 158.8,
+    "largura": 11.92,
+    "altura": 4.97,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "mes",
+    "x": 294.3,
+    "y": 143.9,
+    "altura": 34.45,
+    "estilo": "bloco",
+    "largura_rel": 0.95,
+    "cor": [
+     205,
+     205,
+     205
+    ],
+    "espaco": 3.97
+   }
+  ],
+  [
+   {
+    "tipo": "hora",
+    "x": 141.3,
+    "y": 190.3,
+    "altura": 84.8,
+    "estilo": "bloco",
+    "largura_rel": 0.82,
+    "espaco": 7.95,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "barra",
+    "x": 237.0,
+    "y": 215.5,
+    "largura": 10.93,
+    "altura": 11.26,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "barra",
+    "x": 237.0,
+    "y": 240.0,
+    "largura": 10.93,
+    "altura": 11.26,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "minuto",
+    "x": 256.6,
+    "y": 190.3,
+    "altura": 84.8,
+    "estilo": "bloco",
+    "largura_rel": 0.82,
+    "espaco": 7.95,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "lcd",
+    "x": 161.2,
+    "y": 143.9,
+    "altura": 34.45,
+    "estilo": "bloco",
+    "largura_rel": 0.95,
+    "cor": [
+     205,
+     205,
+     205
+    ],
+    "texto": "Bpm"
+   },
+   {
+    "tipo": "batimentos",
+    "x": 251.3,
+    "y": 143.9,
+    "altura": 34.45,
+    "estilo": "bloco",
+    "largura_rel": 0.95,
+    "cor": [
+     205,
+     205,
+     205
+    ],
+    "w": 75.52,
+    "alinhar": "RIGHT",
+    "espaco": 3.97
+   }
+  ],
+  [
+   {
+    "tipo": "hora",
+    "x": 141.3,
+    "y": 190.3,
+    "altura": 84.8,
+    "estilo": "bloco",
+    "largura_rel": 0.82,
+    "espaco": 7.95,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "barra",
+    "x": 237.0,
+    "y": 215.5,
+    "largura": 10.93,
+    "altura": 11.26,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "barra",
+    "x": 237.0,
+    "y": 240.0,
+    "largura": 10.93,
+    "altura": 11.26,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "minuto",
+    "x": 256.6,
+    "y": 190.3,
+    "altura": 84.8,
+    "estilo": "bloco",
+    "largura_rel": 0.82,
+    "espaco": 7.95,
+    "cor": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "tipo": "lcd",
+    "x": 161.2,
+    "y": 143.9,
+    "altura": 34.45,
+    "estilo": "bloco",
+    "largura_rel": 0.95,
+    "cor": [
+     205,
+     205,
+     205
+    ],
+    "texto": "Bat"
+   },
+   {
+    "tipo": "bateria",
+    "x": 251.3,
+    "y": 143.9,
+    "altura": 34.45,
+    "estilo": "bloco",
+    "largura_rel": 0.95,
+    "cor": [
+     205,
+     205,
+     205
+    ],
+    "w": 75.52,
+    "alinhar": "RIGHT",
+    "espaco": 3.97
+   }
+  ]
+ ],
+ "toque": [
+  102.2,
+  138.6,
+  290.18,
+  141.78
+ ],
+ "medidores": [
+  {
+   "dado": "bateria",
+   "camada": "mostrador_limpo.png",
+   "quadros": [
+    "bat00.png",
+    "bat01.png",
+    "bat02.png",
+    "bat03.png",
+    "bat04.png",
+    "bat05.png",
+    "bat06.png",
+    "bat07.png",
+    "bat08.png",
+    "bat09.png",
+    "bat10.png"
+   ],
+   "area": [
+    163,
+    107,
+    33,
+    19
+   ]
+  },
+  {
+   "dado": "passos",
+   "camada": "mostrador_limpo.png",
+   "quadros": [
+    "gra00.png",
+    "gra01.png",
+    "gra02.png",
+    "gra03.png",
+    "gra04.png",
+    "gra05.png",
+    "gra06.png",
+    "gra07.png",
+    "gra08.png",
+    "gra09.png",
+    "gra10.png",
+    "gra11.png",
+    "gra12.png",
+    "gra13.png",
+    "gra14.png",
+    "gra15.png",
+    "gra16.png",
+    "gra17.png",
+    "gra18.png",
+    "gra19.png",
+    "gra20.png",
+    "gra21.png",
+    "gra22.png",
+    "gra23.png",
+    "gra24.png"
+   ],
+   "area": [
+    136,
+    315,
+    218,
+    46
+   ]
+  }
+ ],
+ "estados": [
+  {
+   "estado": "LOCK",
+   "img": "ic_cadeado.png",
+   "escala": 0.6625,
+   "x": 263.2,
+   "y": 104.2
+  },
+  {
+   "estado": "CLOCK",
+   "img": "ic_alarme.png",
+   "escala": 0.6625,
+   "x": 294.3,
+   "y": 104.2
+  },
+  {
+   "estado": "DISCONNECT",
+   "img": "ic_bluetooth_apagado.png",
+   "escala": 0.6625,
+   "x": 326.8,
+   "y": 104.2
+  }
+ ],
+ "marcas_segundos": {
+  "centro": [
+   243.0,
+   241.3
+  ],
+  "r0": 174.24,
+  "r1": 183.51,
+  "espessura": 3.31,
+  "cor": [
+   225,
+   225,
+   225
+  ],
+  "pular": 5
+ },
+ "aod_itens": [
+  {
+   "tipo": "hora",
+   "x": 141.3,
+   "y": 190.3,
+   "altura": 84.8,
+   "estilo": "bloco",
+   "largura_rel": 0.82,
+   "espaco": 7.95,
+   "cor": [
+    125,
+    125,
+    125
+   ]
+  },
+  {
+   "tipo": "barra",
+   "x": 237.0,
+   "y": 215.5,
+   "largura": 10.93,
+   "altura": 11.26,
+   "cor": [
+    125,
+    125,
+    125
+   ]
+  },
+  {
+   "tipo": "barra",
+   "x": 237.0,
+   "y": 240.0,
+   "largura": 10.93,
+   "altura": 11.26,
+   "cor": [
+    125,
+    125,
+    125
+   ]
+  },
+  {
+   "tipo": "minuto",
+   "x": 256.6,
+   "y": 190.3,
+   "altura": 84.8,
+   "estilo": "bloco",
+   "largura_rel": 0.82,
+   "espaco": 7.95,
+   "cor": [
+    125,
+    125,
+    125
+   ]
+  },
+  {
+   "tipo": "semana",
+   "x": 143.9,
+   "y": 143.9,
+   "altura": 34.45,
+   "estilo": "bloco",
+   "largura_rel": 0.95,
+   "cor": [
+    95,
+    95,
+    95
+   ],
+   "alinhar": "RIGHT"
+  },
+  {
+   "tipo": "dia",
+   "x": 229.4,
+   "y": 143.9,
+   "altura": 34.45,
+   "estilo": "bloco",
+   "largura_rel": 0.95,
+   "cor": [
+    95,
+    95,
+    95
+   ],
+   "espaco": 3.97
+  },
+  {
+   "tipo": "barra",
+   "x": 277.1,
+   "y": 158.8,
+   "largura": 11.92,
+   "altura": 4.97,
+   "cor": [
+    95,
+    95,
+    95
+   ]
+  },
+  {
+   "tipo": "mes",
+   "x": 294.3,
+   "y": 143.9,
+   "altura": 34.45,
+   "estilo": "bloco",
+   "largura_rel": 0.95,
+   "cor": [
+    95,
+    95,
+    95
+   ],
+   "espaco": 3.97
+  }
+ ],
+ "aod": {
+  "mascara": "claro",
+  "cor": [
+   80,
+   80,
+   80
+  ],
+  "raio_min": 160.32,
+  "raio_max": 185.5,
+  "excluir": [
+   [
+    324.1,
+    100.9,
+    29.15,
+    34.45
+   ],
+   [
+    355.9,
+    319.5,
+    21.2,
+    29.15
+   ],
+   [
+    112.1,
+    319.5,
+    23.85,
+    29.15
+   ],
+   [
+    194.3,
+    375.1,
+    96.72,
+    23.85
+   ]
+  ]
+ },
+ "previa": {
+  "h": 19,
+  "m": 36,
+  "s": 22,
+  "h24": true,
+  "meta_passos": 8000,
+  "estados": [
+   "CLOCK"
+  ],
+  "valores": {
+   "STEP": "3770",
+   "BATTERY": "80",
+   "HEART": "82"
+  }
+ }
+}
