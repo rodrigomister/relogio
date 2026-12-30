@@ -1,7 +1,7 @@
 {
  "nome": "Aviator sem aro",
  "slug": "AviatorSemAro",
- "revisao": 1,
+ "revisao": 2,
  "tamanhos": [
   48
  ],
@@ -86,12 +86,12 @@
  ],
  "data_imagens": {
   "fonte": "barlow-semi-condensed-latin-600-normal.ttf",
-  "altura": 16.4,
+  "altura": 23.3,
   "largura_rel": 1.05,
   "angulo": 28,
   "em": [
-   351.1,
-   313.2
+   349.7,
+   317.6
   ],
   "cor": [
    240,
@@ -129,10 +129,10 @@
     113.5
    ],
    [
-    326.4,
-    288.9,
-    70.5,
-    57.5
+    309.5,
+    282.1,
+    86.0,
+    68.4
    ],
    [
     178.5,

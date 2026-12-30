@@ -33,6 +33,10 @@ for g in (118,136,153.5):
     s,c=math.sin(math.radians(g)),math.cos(math.radians(g)); p.line([((C[0]+322*s)*4,(C[1]-322*c)*4),((C[0]+338*s)*4,(C[1]-338*c)*4)],fill=BR+(255,),width=9)
 im.alpha_composite(d.resize((W,H),Image.LANCZOS)); escreve('400',301.5,53.9,23,(22,22,22),.8)
 f=ImageFont.truetype(F,24*4); q=Image.new('RGBA',(400,400),BR+(0,)); b=f.getbbox('30'); ImageDraw.Draw(q).text((200-(b[0]+b[2])/2,200-(b[1]+b[3])/2),'30',font=f,fill=BR+(255,)); q=q.resize((100,100),Image.LANCZOS); im.alpha_composite(q,(round(X(244.3)-50),round(307-50)))
+# janela da data 35% maior: endireita, amplia e gira de volta
+c0=(X(515),471.5); q=im.rotate(ang,Image.BICUBIC,center=c0).crop((round(c0[0]-25.5),round(c0[1]-23.5),round(c0[0]+25.5),round(c0[1]+23.5))); w=q.resize((round(q.width*1.35)*4,round(q.height*1.35)*4),Image.LANCZOS)
+k=Image.new('L',w.size); ImageDraw.Draw(k).rounded_rectangle([0,0,w.width-1,w.height-1],22,fill=255); w.putalpha(k); g=Image.new('RGBA',(480,480)); g.paste(w,(240-w.width//2,240-w.height//2)); g=g.rotate(-ang,Image.BICUBIC).resize((120,120),Image.LANCZOS)
+im.alpha_composite(g,(round(X(513))-60,478-60))
 im.save('mostrador_limpo.png')
 o=Image.open('src/aviator_aro.png').convert('RGBA'); q=np.array(o); q[717:,:,3]=0; estica(Image.fromarray(q),347.5,1.034).save('aro_limpo.png') if False else None
 m1=Image.new('RGBA',(760,760)); m1.paste(Image.fromarray(q),(25,20)); estica(m1,372.5,1.034).save('aro_limpo.png')

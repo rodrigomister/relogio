@@ -1,7 +1,7 @@
 {
  "nome": "Aviator",
  "slug": "Aviator",
- "revisao": 1,
+ "revisao": 2,
  "tamanhos": [
   48
  ],
@@ -94,12 +94,12 @@
  ],
  "data_imagens": {
   "fonte": "barlow-semi-condensed-latin-600-normal.ttf",
-  "altura": 14.3,
+  "altura": 20.3,
   "largura_rel": 1.05,
   "angulo": 28,
   "em": [
-   336.8,
-   303.8
+   335.6,
+   307.6
   ],
   "cor": [
    240,
@@ -137,10 +137,10 @@
     98.9
    ],
    [
-    315.3,
-    282.6,
-    61.4,
-    50.1
+    300.6,
+    276.7,
+    74.9,
+    59.6
    ],
    [
     186.4,
