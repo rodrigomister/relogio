@@ -6,7 +6,14 @@ export const SONS = [
   { id: 'casio_robusto', nome: 'Casio robusto' },
   { id: 'casio_antigo', nome: 'Casio antigo' },
   { id: 'aqualand_duplo', nome: 'Aqualand duplo' },
-  { id: 'aqualand_mergulho', nome: 'Aqualand mergulho' }
+  { id: 'aqualand_mergulho', nome: 'Aqualand mergulho' },
+  { id: 'citizen_grilo', nome: 'Citizen grilo' },
+  { id: 'citizen_grilo_rapido', nome: 'Grilo rápido' },
+  { id: 'citizen_grilo_grave', nome: 'Grilo grave' },
+  { id: 'citizen_trinado', nome: 'Citizen trinado' },
+  { id: 'casio_alarme', nome: 'Casio alarme' },
+  { id: 'seiko_duplo', nome: 'Seiko duplo' },
+  { id: 'timex_triplo', nome: 'Timex triplo' }
 ]
 
 const PADRAO = {
