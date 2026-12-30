@@ -1,0 +1,163 @@
+{
+ "nome": "Aviator",
+ "slug": "Aviator",
+ "revisao": 1,
+ "tamanhos": [
+  48
+ ],
+ "fundo": [
+  {
+   "img": "mostrador_limpo.png",
+   "centro": [
+    357.3,
+    364.5
+   ],
+   "escala": 0.596
+  },
+  {
+   "img": "aro_limpo.png",
+   "centro": [
+    371.5,
+    374.5
+   ],
+   "escala": 0.672
+  }
+ ],
+ "ponteiros": {
+  "hora": {
+   "img": "horas.png",
+   "centro": [
+    41,
+    253.5
+   ],
+   "comprimento": 102.5
+  },
+  "minuto": {
+   "img": "minutos.png",
+   "centro": [
+    23,
+    383.5
+   ],
+   "comprimento": 150.2
+  },
+  "segundo": {
+   "img": "segundos.png",
+   "centro": [
+    18.1,
+    353.5
+   ],
+   "comprimento": 159.7,
+   "pino": 0
+  }
+ },
+ "ponteiros_extra": [
+  {
+   "img": "sub1.png",
+   "centro": [
+    147.4,
+    150
+   ],
+   "comprimento": 35.2,
+   "em": [
+    170.6,
+    234.3
+   ],
+   "dado": "passos"
+  },
+  {
+   "img": "sub1.png",
+   "centro": [
+    147.4,
+    150
+   ],
+   "comprimento": 35.2,
+   "em": [
+    310.0,
+    234.3
+   ],
+   "dado": "segundo",
+   "max": 60
+  },
+  {
+   "img": "sub1.png",
+   "centro": [
+    147.4,
+    150
+   ],
+   "comprimento": 35.2,
+   "em": [
+    240.7,
+    317.8
+   ],
+   "dado": "bateria"
+  }
+ ],
+ "data_imagens": {
+  "fonte": "barlow-semi-condensed-latin-600-normal.ttf",
+  "altura": 14.3,
+  "largura_rel": 1.05,
+  "angulo": 28,
+  "em": [
+   336.8,
+   303.8
+  ],
+  "cor": [
+   240,
+   240,
+   240
+  ]
+ },
+ "paginas": [],
+ "aod": {
+  "mascara": "claro",
+  "cor": [
+   86,
+   86,
+   86
+  ],
+  "raio_min": 106.1,
+  "raio_max": 169.3,
+  "excluir": [
+   [
+    120.1,
+    192.6,
+    100.7,
+    90.6
+   ],
+   [
+    260.1,
+    192.6,
+    100.1,
+    90.6
+   ],
+   [
+    190.7,
+    267.1,
+    100.7,
+    98.9
+   ],
+   [
+    315.3,
+    282.6,
+    61.4,
+    50.1
+   ],
+   [
+    186.4,
+    130.0,
+    110.5,
+    54.8
+   ]
+  ]
+ },
+ "previa": {
+  "h": 10,
+  "m": 8,
+  "s": 36,
+  "meta_passos": 10000,
+  "valores": {
+   "STEP": "6800",
+   "BATTERY": "80"
+  }
+ }
+}
