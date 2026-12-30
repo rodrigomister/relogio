@@ -1,0 +1,119 @@
+{
+ "nome": "Fumaca",
+ "slug": "Fumaca",
+ "revisao": 1,
+ "tamanhos": [
+  48
+ ],
+ "fundo": [
+  {
+   "img": "mostrador_limpo.png",
+   "centro": [
+    337.2,
+    333.7
+   ],
+   "escala": 0.487
+  },
+  {
+   "img": "aro.png",
+   "centro": [
+    357.2,
+    349.5
+   ],
+   "escala": 0.686
+  }
+ ],
+ "ponteiros": {
+  "hora": {
+   "img": "horas.png",
+   "centro": [
+    47.5,
+    210
+   ],
+   "comprimento": 94.0
+  },
+  "minuto": {
+   "img": "minutos.png",
+   "centro": [
+    39.5,
+    271
+   ],
+   "comprimento": 135.4
+  },
+  "segundo": {
+   "img": "segundos.png",
+   "centro": [
+    28.3,
+    245.5
+   ],
+   "comprimento": 146.1
+  }
+ },
+ "indicador_24h": {
+  "img": "indicador.png",
+  "centro": [
+   47.5,
+   227.5
+  ],
+  "comprimento": 57.5
+ },
+ "paginas": [
+  [
+   {
+    "tipo": "dia",
+    "estilo": "liso",
+    "x": 331.8,
+    "y": 235.7,
+    "altura": 13,
+    "zero": false,
+    "alinhar": "CENTER_H",
+    "cor": [
+     18,
+     18,
+     20
+    ]
+   }
+  ]
+ ],
+ "aod": {
+  "mascara": "claro",
+  "cor": [
+   78,
+   82,
+   92
+  ],
+  "raio_min": 94,
+  "raio_max": 159,
+  "excluir": [
+   [
+    195.2,
+    284.1,
+    92.53,
+    95.939
+   ],
+   [
+    270.2,
+    204.7,
+    82.78999999999999,
+    20.941
+   ],
+   [
+    318.9,
+    225.6,
+    43.83,
+    33.603
+   ],
+   [
+    265.324,
+    263.376,
+    78.89399999999999,
+    22.402
+   ]
+  ]
+ },
+ "previa": {
+  "h": 10,
+  "m": 9,
+  "s": 35
+ }
+}

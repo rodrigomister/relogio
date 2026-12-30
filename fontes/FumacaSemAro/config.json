@@ -1,0 +1,111 @@
+{
+ "nome": "Fumaca sem aro",
+ "slug": "FumacaSemAro",
+ "revisao": 1,
+ "tamanhos": [
+  48
+ ],
+ "fundo": [
+  {
+   "img": "mostrador_limpo.png",
+   "centro": [
+    337.2,
+    333.7
+   ],
+   "escala": 0.733
+  }
+ ],
+ "ponteiros": {
+  "hora": {
+   "img": "horas.png",
+   "centro": [
+    47.5,
+    210
+   ],
+   "comprimento": 141.5
+  },
+  "minuto": {
+   "img": "minutos.png",
+   "centro": [
+    39.5,
+    271
+   ],
+   "comprimento": 203.8
+  },
+  "segundo": {
+   "img": "segundos.png",
+   "centro": [
+    28.3,
+    245.5
+   ],
+   "comprimento": 219.9
+  }
+ },
+ "indicador_24h": {
+  "img": "indicador.png",
+  "centro": [
+   47.5,
+   227.5
+  ],
+  "comprimento": 86.5
+ },
+ "paginas": [
+  [
+   {
+    "tipo": "dia",
+    "estilo": "liso",
+    "x": 378.2,
+    "y": 233.8,
+    "altura": 19,
+    "zero": false,
+    "alinhar": "CENTER_H",
+    "cor": [
+     18,
+     18,
+     20
+    ]
+   }
+  ]
+ ],
+ "aod": {
+  "mascara": "claro",
+  "cor": [
+   78,
+   82,
+   92
+  ],
+  "raio_min": 141,
+  "raio_max": 239,
+  "excluir": [
+   [
+    172.6,
+    306.3,
+    139.27,
+    144.401
+   ],
+   [
+    285.4,
+    186.9,
+    124.61,
+    31.519
+   ],
+   [
+    358.7,
+    218.4,
+    65.97,
+    50.577
+   ],
+   [
+    278.116,
+    275.18399999999997,
+    118.746,
+    33.717999999999996
+   ]
+  ]
+ },
+ "previa": {
+  "h": 10,
+  "m": 9,
+  "s": 35
+ }
+}
