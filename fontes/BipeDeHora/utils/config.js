@@ -13,7 +13,8 @@ export const SONS = [
   { id: 'citizen_trinado', nome: 'Citizen trinado' },
   { id: 'casio_alarme', nome: 'Casio alarme' },
   { id: 'seiko_duplo', nome: 'Seiko duplo' },
-  { id: 'timex_triplo', nome: 'Timex triplo' }
+  { id: 'timex_triplo', nome: 'Timex triplo' },
+  { id: 'citizen_grilo_2x', nome: 'Citizen grilo 2x' }
 ]
 
 const PADRAO = {

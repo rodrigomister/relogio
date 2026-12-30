@@ -20,6 +20,7 @@ salvar('aqualand_mergulho',*rep(3,tom(2731,120),70))      # tres bipes de aviso
 # grilo: agudo de 4096 Hz picotado em pulsos curtos, em grupos ("cri-cri-cri")
 def cri(f,pulsos,liga,pausa): return np.concatenate(rep(pulsos,tom(f,liga),pausa))
 salvar('citizen_grilo',*rep(3,cri(4096,4,15.6,15.6),110))
+salvar('citizen_grilo_2x',*rep(2,cri(4096,4,15.6,15.6),110))
 salvar('citizen_grilo_rapido',*rep(2,cri(4096,10,7.8,7.8),130))
 salvar('citizen_grilo_grave',*rep(3,cri(2731,3,20,16),120))
 salvar('citizen_trinado',*[tom(4096 if i%2==0 else 3277,31) for i in range(16)])
