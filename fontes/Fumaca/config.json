@@ -1,7 +1,7 @@
 {
  "nome": "Fumaca",
  "slug": "Fumaca",
- "revisao": 1,
+ "revisao": 2,
  "tamanhos": [
   48
  ],
@@ -62,9 +62,9 @@
    {
     "tipo": "dia",
     "estilo": "liso",
-    "x": 331.8,
-    "y": 235.7,
-    "altura": 13,
+    "x": 323.3,
+    "y": 233.5,
+    "altura": 18,
     "zero": false,
     "alinhar": "CENTER_H",
     "cor": [
@@ -98,10 +98,10 @@
     20.941
    ],
    [
-    318.9,
-    225.6,
-    43.83,
-    33.603
+    308.2,
+    222.2,
+    54.544,
+    40.908
    ],
    [
     265.324,

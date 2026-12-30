@@ -1,7 +1,7 @@
 {
  "nome": "Fumaca sem aro",
  "slug": "FumacaSemAro",
- "revisao": 1,
+ "revisao": 2,
  "tamanhos": [
   48
  ],
@@ -54,9 +54,9 @@
    {
     "tipo": "dia",
     "estilo": "liso",
-    "x": 378.2,
-    "y": 233.8,
-    "altura": 19,
+    "x": 365.5,
+    "y": 230.2,
+    "altura": 27,
     "zero": false,
     "alinhar": "CENTER_H",
     "cor": [
@@ -90,10 +90,10 @@
     31.519
    ],
    [
-    358.7,
-    218.4,
-    65.97,
-    50.577
+    342.6,
+    213.2,
+    82.096,
+    61.571999999999996
    ],
    [
     278.116,
