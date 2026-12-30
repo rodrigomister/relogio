@@ -1,0 +1,407 @@
+{
+ "nome": "Fenix sem aro",
+ "slug": "FenixSemAro",
+ "revisao": 1,
+ "tamanhos": [
+  48
+ ],
+ "fundo": [
+  {
+   "img": "mostrador_limpo.png",
+   "centro": [
+    341.5,
+    342
+   ],
+   "escala": 0.722
+  }
+ ],
+ "paginas": [
+  [
+   {
+    "tipo": "hora",
+    "x": 198.5,
+    "y": 215.2,
+    "altura": 60.65,
+    "fonte": "barlow-latin-700-italic.ttf",
+    "cor": [
+     240,
+     240,
+     240
+    ],
+    "largura_rel": 0.95,
+    "espaco": -4.33
+   },
+   {
+    "tipo": "minuto",
+    "x": 289.5,
+    "y": 215.2,
+    "altura": 60.65,
+    "fonte": "barlow-latin-700-italic.ttf",
+    "cor": [
+     198,
+     250,
+     0
+    ],
+    "largura_rel": 0.95,
+    "espaco": -4.33
+   },
+   {
+    "tipo": "segundo",
+    "x": 391.3,
+    "y": 232.5,
+    "altura": 26.71,
+    "fonte": "barlow-latin-600-italic.ttf",
+    "cor": [
+     240,
+     240,
+     240
+    ],
+    "largura_rel": 0.92,
+    "espaco": -2.17
+   },
+   {
+    "tipo": "semana",
+    "x": 302.5,
+    "y": 307.2,
+    "altura": 19.49,
+    "fonte": "barlow-semi-condensed-latin-600-normal.ttf",
+    "cor": [
+     240,
+     240,
+     240
+    ],
+    "alinhar": "RIGHT"
+   },
+   {
+    "tipo": "dia",
+    "x": 358.0,
+    "y": 307.2,
+    "altura": 19.49,
+    "fonte": "barlow-semi-condensed-latin-600-normal.ttf",
+    "cor": [
+     240,
+     240,
+     240
+    ],
+    "espaco": -1.44
+   },
+   {
+    "tipo": "batimentos",
+    "x": 146.5,
+    "y": 122.0,
+    "altura": 26.71,
+    "fonte": "barlow-latin-600-italic.ttf",
+    "cor": [
+     240,
+     240,
+     240
+    ],
+    "w": 73.64,
+    "alinhar": "CENTER_H",
+    "espaco": -2.17,
+    "largura_rel": 0.93
+   },
+   {
+    "tipo": "texto",
+    "x": 183.0,
+    "y": 160.3,
+    "altura": 17.33,
+    "fonte": "barlow-semi-condensed-latin-600-normal.ttf",
+    "cor": [
+     240,
+     240,
+     240
+    ],
+    "texto": "BPM",
+    "meio": true
+   },
+   {
+    "tipo": "bateria",
+    "x": 76.5,
+    "y": 250.6,
+    "altura": 27.44,
+    "fonte": "barlow-latin-600-italic.ttf",
+    "cor": [
+     240,
+     240,
+     240
+    ],
+    "w": 75.09,
+    "alinhar": "CENTER_H",
+    "espaco": -2.17,
+    "largura_rel": 0.93
+   },
+   {
+    "tipo": "passos",
+    "x": 129.2,
+    "y": 356.0,
+    "altura": 24.55,
+    "fonte": "barlow-latin-600-italic.ttf",
+    "cor": [
+     240,
+     240,
+     240
+    ],
+    "w": 102.52,
+    "alinhar": "CENTER_H",
+    "espaco": -2.17,
+    "largura_rel": 0.9
+   },
+   {
+    "tipo": "estresse",
+    "x": 287.3,
+    "y": 84.9,
+    "altura": 18.77,
+    "fonte": "barlow-semi-condensed-latin-600-italic.ttf",
+    "cor": [
+     240,
+     240,
+     240
+    ],
+    "w": 50.54,
+    "alinhar": "LEFT",
+    "espaco": -1.44
+   },
+   {
+    "tipo": "nascer_sol",
+    "x": 286.6,
+    "y": 367.9,
+    "altura": 18.05,
+    "fonte": "barlow-semi-condensed-latin-600-italic.ttf",
+    "cor": [
+     240,
+     240,
+     240
+    ],
+    "w": 69.31,
+    "alinhar": "LEFT",
+    "espaco": -1.44
+   }
+  ]
+ ],
+ "aod_itens": [
+  {
+   "tipo": "hora",
+   "x": 198.5,
+   "y": 215.2,
+   "altura": 60.65,
+   "fonte": "barlow-latin-700-italic.ttf",
+   "cor": [
+    150,
+    150,
+    150
+   ],
+   "largura_rel": 0.95,
+   "espaco": -4.33
+  },
+  {
+   "tipo": "minuto",
+   "x": 289.5,
+   "y": 215.2,
+   "altura": 60.65,
+   "fonte": "barlow-latin-700-italic.ttf",
+   "cor": [
+    120,
+    150,
+    0
+   ],
+   "largura_rel": 0.95,
+   "espaco": -4.33
+  },
+  {
+   "tipo": "semana",
+   "x": 302.5,
+   "y": 307.2,
+   "altura": 19.49,
+   "fonte": "barlow-semi-condensed-latin-600-normal.ttf",
+   "cor": [
+    120,
+    120,
+    120
+   ],
+   "alinhar": "RIGHT"
+  },
+  {
+   "tipo": "dia",
+   "x": 358.0,
+   "y": 307.2,
+   "altura": 19.49,
+   "fonte": "barlow-semi-condensed-latin-600-normal.ttf",
+   "cor": [
+    120,
+    120,
+    120
+   ],
+   "espaco": -1.44
+  }
+ ],
+ "medidores": [
+  {
+   "dado": "batimentos",
+   "camada": "mostrador_limpo.png",
+   "quadros": [
+    "cor00.png",
+    "cor01.png",
+    "cor02.png",
+    "cor03.png",
+    "cor04.png",
+    "cor05.png",
+    "cor06.png",
+    "cor07.png",
+    "cor08.png",
+    "cor09.png",
+    "cor10.png",
+    "cor11.png",
+    "cor12.png",
+    "cor13.png",
+    "cor14.png",
+    "cor15.png",
+    "cor16.png",
+    "cor17.png",
+    "cor18.png",
+    "cor19.png",
+    "cor20.png",
+    "cor21.png",
+    "cor22.png",
+    "cor23.png",
+    "cor24.png"
+   ],
+   "area": [
+    122,
+    73,
+    124,
+    101
+   ],
+   "min": 40,
+   "max": 190
+  },
+  {
+   "dado": "bateria",
+   "camada": "mostrador_limpo.png",
+   "quadros": [
+    "bat00.png",
+    "bat01.png",
+    "bat02.png",
+    "bat03.png",
+    "bat04.png",
+    "bat05.png",
+    "bat06.png",
+    "bat07.png",
+    "bat08.png",
+    "bat09.png",
+    "bat10.png",
+    "bat11.png",
+    "bat12.png",
+    "bat13.png",
+    "bat14.png",
+    "bat15.png",
+    "bat16.png",
+    "bat17.png",
+    "bat18.png",
+    "bat19.png",
+    "bat20.png"
+   ],
+   "area": [
+    46,
+    181,
+    134,
+    135
+   ]
+  },
+  {
+   "dado": "passos",
+   "camada": "mostrador_limpo.png",
+   "quadros": [
+    "pas00.png",
+    "pas01.png",
+    "pas02.png",
+    "pas03.png",
+    "pas04.png",
+    "pas05.png",
+    "pas06.png",
+    "pas07.png",
+    "pas08.png",
+    "pas09.png",
+    "pas10.png",
+    "pas11.png",
+    "pas12.png",
+    "pas13.png",
+    "pas14.png",
+    "pas15.png",
+    "pas16.png",
+    "pas17.png",
+    "pas18.png",
+    "pas19.png",
+    "pas20.png",
+    "pas21.png",
+    "pas22.png",
+    "pas23.png",
+    "pas24.png",
+    "pas25.png",
+    "pas26.png",
+    "pas27.png",
+    "pas28.png",
+    "pas29.png",
+    "pas30.png",
+    "pas31.png",
+    "pas32.png",
+    "pas33.png",
+    "pas34.png",
+    "pas35.png",
+    "pas36.png"
+   ],
+   "area": [
+    121,
+    299,
+    118,
+    118
+   ]
+  },
+  {
+   "dado": "bateria",
+   "camada": "mostrador_limpo.png",
+   "quadros": [
+    "ico00.png",
+    "ico01.png",
+    "ico02.png",
+    "ico03.png",
+    "ico04.png",
+    "ico05.png",
+    "ico06.png",
+    "ico07.png",
+    "ico08.png",
+    "ico09.png",
+    "ico10.png"
+   ],
+   "area": [
+    257,
+    307,
+    35,
+    21
+   ]
+  }
+ ],
+ "aod": {
+  "mascara": "claro",
+  "cor": [
+   62,
+   62,
+   62
+  ],
+  "raio_min": 207.94,
+  "raio_max": 235.37
+ },
+ "previa": {
+  "h": 10,
+  "m": 10,
+  "s": 38,
+  "meta_passos": 10000,
+  "valores": {
+   "HEART": "82",
+   "BATTERY": "80",
+   "STEP": "7300",
+   "STRESS": "88",
+   "SUN_RISE": "05:12"
+  }
+ }
+}
