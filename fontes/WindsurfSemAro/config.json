@@ -1,0 +1,276 @@
+{
+ "nome": "Windsurf sem aro",
+ "slug": "WindsurfSemAro",
+ "revisao": 1,
+ "tamanhos": [
+  48
+ ],
+ "fundo": [
+  {
+   "img": "mostrador_limpo.png",
+   "centro": [
+    369.5,
+    379.5
+   ],
+   "escala": 0.6513
+  }
+ ],
+ "paginas": [
+  [
+   {
+    "tipo": "hora",
+    "x": 97.0,
+    "y": 353.0,
+    "altura": 48.8,
+    "largura": 37.8,
+    "traco": 8.5,
+    "espaco": 1,
+    "zero": false,
+    "alinhar": "RIGHT",
+    "cor": [
+     40,
+     44,
+     38
+    ],
+    "estilo": "cheio"
+   },
+   {
+    "tipo": "minuto",
+    "x": 207.7,
+    "y": 339.3,
+    "altura": 62.5,
+    "largura": 46.9,
+    "traco": 10.4,
+    "espaco": 1,
+    "cor": [
+     40,
+     44,
+     38
+    ],
+    "estilo": "cheio"
+   },
+   {
+    "tipo": "texto",
+    "texto": "•",
+    "x": 192.5,
+    "y": 359.6,
+    "altura": 31.2,
+    "cor": [
+     40,
+     44,
+     38
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "•",
+    "x": 190.6,
+    "y": 383.7,
+    "altura": 31.2,
+    "cor": [
+     40,
+     44,
+     38
+    ]
+   },
+   {
+    "tipo": "am_pm",
+    "x": 104.2,
+    "y": 328.3,
+    "altura": 13.2,
+    "cor": [
+     40,
+     44,
+     38
+    ]
+   },
+   {
+    "tipo": "segundo",
+    "x": 312.6,
+    "y": 194.8,
+    "altura": 41.0,
+    "largura": 31.9,
+    "traco": 7.4,
+    "espaco": 1,
+    "cor": [
+     40,
+     44,
+     38
+    ],
+    "estilo": "cheio"
+   }
+  ]
+ ],
+ "aod_itens": [
+  {
+   "tipo": "hora",
+   "x": 97.0,
+   "y": 353.0,
+   "altura": 48.8,
+   "largura": 37.8,
+   "traco": 8.5,
+   "espaco": 1,
+   "zero": false,
+   "alinhar": "RIGHT",
+   "cor": [
+    150,
+    172,
+    140
+   ],
+   "estilo": "cheio"
+  },
+  {
+   "tipo": "minuto",
+   "x": 207.7,
+   "y": 339.3,
+   "altura": 62.5,
+   "largura": 46.9,
+   "traco": 10.4,
+   "espaco": 1,
+   "cor": [
+    150,
+    172,
+    140
+   ],
+   "estilo": "cheio"
+  },
+  {
+   "tipo": "texto",
+   "texto": "•",
+   "x": 192.5,
+   "y": 359.6,
+   "altura": 31.2,
+   "cor": [
+    150,
+    172,
+    140
+   ]
+  },
+  {
+   "tipo": "texto",
+   "texto": "•",
+   "x": 190.6,
+   "y": 383.7,
+   "altura": 31.2,
+   "cor": [
+    150,
+    172,
+    140
+   ]
+  },
+  {
+   "tipo": "am_pm",
+   "x": 104.2,
+   "y": 328.3,
+   "altura": 13.2,
+   "cor": [
+    150,
+    172,
+    140
+   ]
+  }
+ ],
+ "aod": {
+  "mascara": "claro",
+  "raio_min": 217,
+  "cor": [
+   60,
+   64,
+   60
+  ],
+  "excluir": []
+ },
+ "barra_segundos": {
+  "camada": "mostrador_limpo.png",
+  "quadros": [
+   "barra00.png",
+   "barra01.png",
+   "barra02.png",
+   "barra03.png",
+   "barra04.png",
+   "barra05.png",
+   "barra06.png",
+   "barra07.png",
+   "barra08.png",
+   "barra09.png",
+   "barra10.png",
+   "barra11.png",
+   "barra12.png",
+   "barra13.png",
+   "barra14.png"
+  ],
+  "area": [
+   85,
+   247,
+   323,
+   169
+  ],
+  "mapa": [
+   14,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   10,
+   10,
+   10,
+   10,
+   11,
+   11,
+   11,
+   11,
+   11,
+   12,
+   12,
+   12,
+   12,
+   12,
+   13,
+   13,
+   13,
+   13,
+   13,
+   14,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   10,
+   10,
+   10,
+   10,
+   11,
+   11,
+   11,
+   11,
+   11,
+   12,
+   12,
+   12,
+   12,
+   12,
+   13,
+   13,
+   13,
+   13,
+   13
+  ]
+ },
+ "previa": {
+  "h": 8,
+  "m": 49,
+  "s": 5
+ }
+}

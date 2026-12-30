@@ -1,0 +1,162 @@
+{
+ "nome": "Diver sem aro",
+ "slug": "DiverSemAro",
+ "revisao": 1,
+ "tamanhos": [
+  48
+ ],
+ "fundo": [
+  {
+   "img": "mostrador.png",
+   "centro": [
+    367.5,
+    336.5
+   ],
+   "escala": 0.7275
+  }
+ ],
+ "ponteiros": {
+  "hora": {
+   "img": "ponteiro_horas.png",
+   "centro": [
+    45.5,
+    218
+   ],
+   "comprimento": 109.6
+  },
+  "minuto": {
+   "img": "ponteiro_minutos.png",
+   "centro": [
+    55,
+    244
+   ],
+   "comprimento": 154.5
+  },
+  "segundo": {
+   "img": "ponteiro_segundos.png",
+   "centro": [
+    36,
+    296.5
+   ],
+   "comprimento": 196.8,
+   "pino": 7.7,
+   "clarear": [
+    84,
+    268
+   ]
+  }
+ },
+ "paginas": [
+  [
+   {
+    "tipo": "dia",
+    "x": 161.5,
+    "y": 86.8,
+    "altura": 42.4
+   },
+   {
+    "tipo": "barra",
+    "x": 223.8,
+    "y": 86.8,
+    "altura": 42.4,
+    "largura": 2
+   },
+   {
+    "tipo": "semana",
+    "x": 235.0,
+    "y": 86.8,
+    "altura": 42.4
+   },
+   {
+    "tipo": "texto",
+    "texto": "DIVE",
+    "x": 225.1,
+    "y": 135.4,
+    "altura": 12.5
+   }
+  ],
+  [
+   {
+    "tipo": "relogio",
+    "x": 193.9,
+    "y": 93.0,
+    "altura": 32.4
+   },
+   {
+    "tipo": "texto",
+    "texto": "TIME",
+    "x": 225.1,
+    "y": 135.4,
+    "altura": 12.5
+   }
+  ],
+  [
+   {
+    "tipo": "bateria",
+    "x": 162.8,
+    "y": 93.0,
+    "w": 161.9,
+    "altura": 32.4
+   },
+   {
+    "tipo": "texto",
+    "texto": "BATT %",
+    "x": 225.1,
+    "y": 135.4,
+    "altura": 12.5
+   }
+  ],
+  [
+   {
+    "tipo": "passos",
+    "x": 162.8,
+    "y": 93.0,
+    "w": 161.9,
+    "altura": 32.4
+   },
+   {
+    "tipo": "texto",
+    "texto": "STEPS",
+    "x": 225.1,
+    "y": 135.4,
+    "altura": 12.5
+   }
+  ],
+  [
+   {
+    "tipo": "batimentos",
+    "x": 162.8,
+    "y": 93.0,
+    "w": 161.9,
+    "altura": 32.4
+   },
+   {
+    "tipo": "texto",
+    "texto": "BPM",
+    "x": 225.1,
+    "y": 135.4,
+    "altura": 12.5
+   }
+  ]
+ ],
+ "toque": [
+  127.9,
+  65.6,
+  224.22945205479454,
+  87.20034246575344
+ ],
+ "aod": {
+  "mascara": "lume",
+  "cor": [
+   70,
+   92,
+   58
+  ],
+  "raio_min": 118
+ },
+ "previa": {
+  "h": 12,
+  "m": 52,
+  "s": 20
+ }
+}
