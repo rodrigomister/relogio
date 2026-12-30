@@ -1,0 +1,68 @@
+{
+ "configVersion": "v3",
+ "app": {
+  "appId": 10738301,
+  "appName": "Bipe de Hora",
+  "appType": "app",
+  "version": {
+   "code": 1,
+   "name": "1.0.0"
+  },
+  "icon": "icon.png",
+  "vender": "uso pessoal",
+  "description": "Bipe de hora em hora"
+ },
+ "permissions": [
+  "data:os.device.info",
+  "device:os.local_storage",
+  "device:os.alarm"
+ ],
+ "runtime": {
+  "apiVersion": {
+   "compatible": "3.0.0",
+   "target": "3.0.0",
+   "minVersion": "3.0"
+  }
+ },
+ "debug": false,
+ "targets": {
+  "gt": {
+   "module": {
+    "page": {
+     "pages": [
+      "page/index"
+     ]
+    },
+    "app-service": {
+     "services": [
+      "service/bipe"
+     ]
+    }
+   },
+   "platforms": [
+    {
+     "name": "trex3pro48",
+     "deviceSource": 10551552
+    },
+    {
+     "name": "trex3pro48",
+     "deviceSource": 10551553
+    },
+    {
+     "name": "trex3pro48",
+     "deviceSource": 10551555
+    }
+   ],
+   "designWidth": 480
+  }
+ },
+ "i18n": {
+  "en-US": {
+   "appName": "Bipe de Hora"
+  },
+  "pt-BR": {
+   "appName": "Bipe de Hora"
+  }
+ },
+ "defaultLanguage": "en-US"
+}

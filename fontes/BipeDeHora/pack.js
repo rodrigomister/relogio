@@ -1,0 +1,1 @@
+const zpm=require('/home/claude/tools/node_modules/@zeppos/zpm');zpm.start({path:'/home/claude/beep/app',buildMode:'preview',targets:['gt'],sources:[],jsc:'',png2vg:true}).then(n=>console.log('ZAB='+n)).catch(e=>{console.error(e);process.exit(1)})

@@ -1,0 +1,20 @@
+const fs=require('fs'),vm=require('vm');
+let now=new Date(2026,11,30,13,7,20).getTime();
+const files={},played=[],alarms=new Map();let aid=1,sys={},vol=33,wid=[];
+class Time{constructor(){this.d=new Date(now)}getTime(){return now}getHours(){return new Date(now).getHours()}getMinutes(){return new Date(now).getMinutes()}getSeconds(){return new Date(now).getSeconds()}getDate(){return new Date(now).getDate()}getMonth(){return new Date(now).getMonth()+1}}
+class Vibrator{getType(){return{STRONG_SHORT:1,PAUSE:2}}start(){played.push(['vib',new Date(now)])}}
+const mk=()=>{const h={};const p={event:{PREPARE:1,COMPLETE:2},source:{FILE:1},addEventListener(e,f){h[e]=f},setSource(_,o){if(!fs.existsSync('z/d/assets/'+o.file))throw Error('sem arquivo '+o.file);p.f=o.file},prepare(){h[1](true)},start(){played.push([p.f,new Date(now),vol]);h[2]()},stop(){},release(){},getVolume:()=>vol,setVolume(v){vol=v}};return p};
+const mods={'@zos/fs':{readFileSync:({path})=>files[path],writeFileSync:({path,data})=>{files[path]=data}},'@zos/alarm':{REPEAT_HOUR:'H',REPEAT_ONCE:'O',set(o){if(!fs.existsSync('z/d/'+o.url+'.js'))throw Error('url');alarms.set(aid,{...o,t:o.time?o.time*1000:now+o.delay*1000});return aid++},cancel(i){alarms.delete(i)},getAllAlarms:()=>[...alarms.keys()]},'@zos/sensor':{Time,Vibrator},'@zos/settings':{getSystemMode:()=>sys},'@zos/media':{create:mk,id:{PLAYER:1}},'@zos/utils':{px:x=>x,log:{getLogger:()=>console}},
+'@zos/ui':{widget:new Proxy({},{get:(_,k)=>k}),align:new Proxy({},{get:(_,k)=>k}),text_style:{WRAP:1},prop:{TEXT:'text'},createWidget(t,o){const w={t,o,setProperty(p,v){if(p!=='text')throw Error(String(p));o.text=v}};wid.push(w);return w}}};
+function run(f){let def;const X=class{};const G={__$$module$$__:{},__$$app$$__:{},h:{},__$$R$$__:n=>{if(!mods[n])throw Error(n);return mods[n]},Page:o=>def=o,AppService:o=>def=o};const ctx={console,setTimeout,Date:class extends Date{constructor(...a){a.length?super(...a):super(now)}static now(){return now}},DeviceRuntimeCore:{LifeCycle:{},Page:o=>def=o,AppService:o=>def=o,HmDomApi:X,WidgetFactory:X},__$$hmAppManager$$__:{currentApp:{current:{__globals__:{__$$G$$__:G}},app:{__globals__:{__$$G$$__:G}}}}};ctx.AppService=ctx.Page=o=>def=o;vm.createContext(ctx);let er;ctx.console={log(...a){if(/rror/.test(String(a[0])))er=er||a[1]||a;else console.log(...a)}};vm.runInContext(fs.readFileSync('z/d/'+f,'utf8'),ctx);if(er)throw er;const m=ctx.__$$hmAppManager$$__.currentApp.current.module;return def||m}
+function avancar(horas,jit=0){const end=now+horas*3600e3;let wakes=0;for(;;){const n=[...alarms].filter(([,a])=>a.t<=end).sort((a,b)=>a[1].t-b[1].t)[0];if(!n)break;const[i,a]=n;now=a.t+jit;if(a.repeat_type==='H')a.t+=3600e3;else alarms.delete(i);wakes++;run('service/bipe.js').onInit(a.param)}now=Math.max(now,end);return wakes}
+const show=t=>{console.log(t,played.map(p=>String(p[1].getDate())+'/'+String(p[1].getHours()).padStart(2,'0')+':'+String(p[1].getMinutes()).padStart(2,'0')).join(' '));const r=[...played];played.length=0;return r};
+const pg=run('page/index.js');pg.build();console.log(wid.filter(w=>w.o.text).map(w=>w.o.text).join(' | '));fs.writeFileSync('ui.json',JSON.stringify(wid));
+let w=avancar(48);show('48h padrao, '+w+' despertares:');console.log('volume restaurado:',vol===33);
+w=avancar(24,-4000);show('24h acordando 4s antes, '+w+':');
+sys={DND:true};avancar(24);show('com Nao perturbe:');sys={};
+const B=t=>wid.filter(x=>x.t==='BUTTON'&&x.o.text===t);
+wid=[];const p2=run('page/index.js');p2.build();const tx=()=>wid.filter(x=>x.t==='TEXT').map(x=>x.o.text);
+B('>')[0].o.click_func();console.log(tx()[3],played.at(-1)[0]);played.length=0;B('+')[1].o.click_func();B('-')[2].o.click_func();console.log(tx().filter(s=>/Toca|^\d\d:/.test(s)));
+B('Testar em 15 s')[0].o.click_func();avancar(1/60);console.log('teste 15s tocou:',played.length,played[0][0]);played.length=0;avancar(24);show('silencio 23 a 05:');
+B('Período sem tocar: sim')[0].o.click_func();avancar(24);console.log('sem silencio, bipes em 24h:',played.length);played.length=0;B('LIGADO')[0].o.click_func();avancar(24);console.log('desligado:',played.length,'alarmes:',alarms.size);
