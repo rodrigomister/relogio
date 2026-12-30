@@ -37,7 +37,8 @@ def salvar(a,n): Image.fromarray(np.concatenate([a,im[...,3:]],2).clip(0,255).as
 salvar(rgb,'mostrador_limpo.png')
 a=rgb.copy()
 for i in range(15):
-    if i: m=seg[i-1][...,None]; a=a*(1-m)+np.array([17,16,16])*m
+    # LCD nunca veda 100%: o segmento escurece, mas deixa passar um pouco da cor
+    if i: m=seg[i-1][...,None]; a=a*(1-m)+(rgb*.27+np.array([13,13,13]))*m
     salvar(a,f'barra{i:02d}.png')
 r=np.array(Image.open('aro.png').convert('RGBA')); z=r[166:182,96:108]; k=z[...,:3].mean(2)>40; z[k&(z[...,3]>0),:3]=(8,8,8); Image.fromarray(r).save('aro_limpo.png')
 S=Image.new('RGB',(1500,1250))
