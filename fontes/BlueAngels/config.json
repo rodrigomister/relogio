@@ -1,0 +1,401 @@
+{
+ "nome": "Blue Angels",
+ "slug": "BlueAngels",
+ "revisao": 1,
+ "tamanhos": [
+  48
+ ],
+ "fundo": [
+  {
+   "img": "mostrador_limpo.png",
+   "centro": [
+    660,
+    660
+   ],
+   "escala": 0.3664
+  }
+ ],
+ "ponteiros": {
+  "hora": {
+   "img": "horas.png",
+   "centro": [
+    100,
+    400
+   ],
+   "comprimento": 116.52
+  },
+  "minuto": {
+   "img": "minutos.png",
+   "centro": [
+    100,
+    400
+   ],
+   "comprimento": 155.35
+  },
+  "segundo": {
+   "img": "segundos.png",
+   "centro": [
+    100,
+    400
+   ],
+   "comprimento": 157.55
+  }
+ },
+ "ponteiros_extra": [
+  {
+   "img": "p_amarelo.png",
+   "centro": [
+    100,
+    400
+   ],
+   "comprimento": 44.7,
+   "em": [
+    240.7,
+    164.5
+   ],
+   "dado": "minuto",
+   "max": 60
+  },
+  {
+   "img": "p_branco.png",
+   "centro": [
+    100,
+    400
+   ],
+   "comprimento": 33.71,
+   "em": [
+    240.7,
+    164.5
+   ],
+   "dado": "hora24",
+   "max": 24
+  },
+  {
+   "img": "p_amarelo.png",
+   "centro": [
+    100,
+    400
+   ],
+   "comprimento": 27.85,
+   "em": [
+    158.8,
+    199.0
+   ],
+   "dado": "bateria",
+   "inicio": -85,
+   "giro": 102
+  },
+  {
+   "img": "p_branco.png",
+   "centro": [
+    100,
+    400
+   ],
+   "comprimento": 24.18,
+   "em": [
+    325.6,
+    199.7
+   ],
+   "dado": "passos"
+  }
+ ],
+ "paginas": [
+  [
+   {
+    "tipo": "semana",
+    "x": 131.2,
+    "y": 247.5,
+    "altura": 21.25,
+    "cor": [
+     34,
+     38,
+     30
+    ]
+   },
+   {
+    "tipo": "dia",
+    "x": 291.7,
+    "y": 248.2,
+    "altura": 20.15,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 10.26,
+    "espaco": 2.2
+   },
+   {
+    "tipo": "lcd",
+    "x": 315.1,
+    "y": 248.2,
+    "altura": 20.15,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "texto": "-"
+   },
+   {
+    "tipo": "mes",
+    "x": 325.7,
+    "y": 248.2,
+    "altura": 20.15,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 10.26,
+    "espaco": 2.2
+   },
+   {
+    "tipo": "relogio",
+    "x": 293.9,
+    "y": 282.7,
+    "altura": 18.69,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 10.63,
+    "espaco": 2.2
+   },
+   {
+    "tipo": "segundo",
+    "x": 293.9,
+    "y": 308.3,
+    "altura": 18.69,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 10.63,
+    "espaco": 2.2
+   }
+  ],
+  [
+   {
+    "tipo": "lcd",
+    "x": 131.2,
+    "y": 247.5,
+    "altura": 21.25,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "texto": "BAT"
+   },
+   {
+    "tipo": "bateria",
+    "x": 291.7,
+    "y": 248.2,
+    "altura": 20.15,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 9.89,
+    "espaco": 2.2,
+    "w": 65.22,
+    "alinhar": "CENTER_H"
+   },
+   {
+    "tipo": "relogio",
+    "x": 293.9,
+    "y": 282.7,
+    "altura": 18.69,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 10.63,
+    "espaco": 2.2
+   },
+   {
+    "tipo": "segundo",
+    "x": 293.9,
+    "y": 308.3,
+    "altura": 18.69,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 10.63,
+    "espaco": 2.2
+   }
+  ],
+  [
+   {
+    "tipo": "lcd",
+    "x": 131.2,
+    "y": 247.5,
+    "altura": 21.25,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "texto": "STP"
+   },
+   {
+    "tipo": "passos",
+    "x": 291.7,
+    "y": 248.2,
+    "altura": 20.15,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 9.89,
+    "espaco": 2.2,
+    "w": 65.22,
+    "alinhar": "CENTER_H"
+   },
+   {
+    "tipo": "relogio",
+    "x": 293.9,
+    "y": 282.7,
+    "altura": 18.69,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 10.63,
+    "espaco": 2.2
+   },
+   {
+    "tipo": "segundo",
+    "x": 293.9,
+    "y": 308.3,
+    "altura": 18.69,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 10.63,
+    "espaco": 2.2
+   }
+  ],
+  [
+   {
+    "tipo": "lcd",
+    "x": 131.2,
+    "y": 247.5,
+    "altura": 21.25,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "texto": "BPM"
+   },
+   {
+    "tipo": "batimentos",
+    "x": 291.7,
+    "y": 248.2,
+    "altura": 20.15,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 9.89,
+    "espaco": 2.2,
+    "w": 65.22,
+    "alinhar": "CENTER_H"
+   },
+   {
+    "tipo": "relogio",
+    "x": 293.9,
+    "y": 282.7,
+    "altura": 18.69,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 10.63,
+    "espaco": 2.2
+   },
+   {
+    "tipo": "segundo",
+    "x": 293.9,
+    "y": 308.3,
+    "altura": 18.69,
+    "cor": [
+     34,
+     38,
+     30
+    ],
+    "largura": 10.63,
+    "espaco": 2.2
+   }
+  ]
+ ],
+ "toque": [
+  115.8,
+  237.3,
+  249.15,
+  104.42
+ ],
+ "aod": {
+  "mascara": "claro",
+  "img": "aod.png",
+  "cor": [
+   86,
+   86,
+   86
+  ],
+  "raio_min": 124.58,
+  "raio_max": 165.61,
+  "excluir": [
+   [
+    201.9,
+    102.4,
+    76.94,
+    16.49
+   ],
+   [
+    118.7,
+    177.9,
+    13.19,
+    23.45
+   ],
+   [
+    348.5,
+    177.9,
+    13.19,
+    23.45
+   ],
+   [
+    190.9,
+    362.9,
+    95.26,
+    11.36
+   ]
+  ]
+ },
+ "previa": {
+  "h": 10,
+  "m": 9,
+  "s": 36,
+  "h24": true,
+  "meta_passos": 10000,
+  "valores": {
+   "STEP": "6800",
+   "BATTERY": "80",
+   "HEART": "72"
+  }
+ }
+}

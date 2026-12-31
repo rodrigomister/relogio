@@ -1,0 +1,1 @@
+Artes e scripts em ../BlueAngels (rodar limpar.py e config.py la).
