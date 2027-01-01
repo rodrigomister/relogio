@@ -33,6 +33,11 @@ function cartao(y, h) {
 
 function mudou() {
   gravar(c)
+  mostrar()
+}
+
+// Abrir o app so mostra e reagenda: nao grava nada
+function mostrar() {
   agendar(c)
   atualizar.forEach((f) => f())
 }
@@ -110,7 +115,7 @@ Page({
     })
     texto({ y: px(1336), h: px(70), color: CINZA, text_size: px(22), text_style: hmUI.text_style.WRAP, text: 'O teste toca com o app fechado e a tela apagada.' })
     hmUI.createWidget(hmUI.widget.FILL_RECT, { x: 0, y: px(1406), w: px(480), h: px(90), color: 0x000000 })
-    mudou()
+    mostrar()
   },
   onDestroy() { soltar() }
 })

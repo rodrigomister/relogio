@@ -2,7 +2,7 @@
 import { set, cancel, getAllAlarms, REPEAT_HOUR, REPEAT_ONCE } from '@zos/alarm'
 import { Time } from '@zos/sensor'
 import { getSystemMode } from '@zos/settings'
-import { ler, gravar, toca, hh } from './config'
+import { ler, lerUltimo, gravarUltimo, toca, hh } from './config'
 import { tocar, vibrar } from './audio'
 
 const SERVICO = 'service/bipe'
@@ -62,6 +62,7 @@ function mudo(c) {
 }
 
 let ultimoTeste = 0
+let ultimaHora = ''
 export function acordou(param) {
   if (param !== 'hora' && param !== 'teste') return
   const c = ler()
@@ -82,9 +83,9 @@ export function acordou(param) {
   const h = adiantado ? (t.getHours() + 1) % 24 : t.getHours()
   if (!toca(c, (h + 1) % 24)) agendar(c, adiantado) // pula de uma vez o periodo de silencio
   const chave = `${t.getMonth()}-${t.getDate()}-${h}`
-  if (!toca(c, h) || c.ultimo === chave) return
-  c.ultimo = chave
-  gravar(c)
+  if (!toca(c, h) || ultimaHora === chave || lerUltimo() === chave) return
+  ultimaHora = chave
+  gravarUltimo(chave)
   if (!mudo(c)) disparar(c)
 }
 

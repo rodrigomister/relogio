@@ -25,30 +25,82 @@ const PADRAO = {
   silencio: true,
   de: 22,
   ate: 6,
-  naoPerturbe: true,
-  ultimo: ''
+  naoPerturbe: true
 }
-const ARQUIVO = 'config.json'
 
-export function ler() {
-  const c = Object.assign({}, PADRAO)
+// Ajustes em duas copias alternadas. So a tela grava, e so quando o usuario muda algo.
+// O servico de hora em hora nunca escreve aqui: anota a ultima hora em outro arquivo.
+const COPIAS = ['ajustes_a.json', 'ajustes_b.json']
+const ANTIGO = 'config.json'
+const ULTIMO = 'ultimo.txt'
+const utf8 = { encoding: 'utf8' }
+
+function ajustar(s, n) {
+  while (s.length < n) s += ' '
+  return s
+}
+
+// Tamanho fixo: nunca sobra pedaco de uma gravacao anterior mais longa
+function escrever(path, s, n) {
   try {
-    const t = readFileSync({ path: ARQUIVO, options: { encoding: 'utf8' } })
-    if (t) {
-      const g = JSON.parse(String(t).replace(/\0+$/, ''))
-      Object.keys(PADRAO).forEach((k) => {
-        if (typeof g[k] === typeof PADRAO[k]) c[k] = g[k]
-      })
-    }
-  } catch (e) {}
-  if (c.som < 0 || c.som >= SONS.length) c.som = 0
+    writeFileSync({ path, data: ajustar(s, n), options: utf8 })
+    return true
+  } catch (e) {
+    return false
+  }
+}
+
+function lerJson(path) {
+  for (let i = 0; i < 3; i++) {
+    try {
+      const t = readFileSync({ path, options: utf8 })
+      if (t) {
+        const g = JSON.parse(String(t).replace(/[\0\s]+$/, ''))
+        if (g && typeof g.som === 'number' && g.som >= 0 && g.som < SONS.length) return g
+      }
+    } catch (e) {}
+  }
+  return null
+}
+
+// Devolve tambem "seq", o numero da gravacao. A copia mais nova vale
+export function ler() {
+  const a = lerJson(COPIAS[0])
+  const b = lerJson(COPIAS[1])
+  let g = a && b ? ((a.seq || 0) >= (b.seq || 0) ? a : b) : a || b
+  if (!g) g = lerJson(ANTIGO)
+  const c = Object.assign({}, PADRAO)
+  if (g) {
+    Object.keys(PADRAO).forEach((k) => {
+      if (typeof g[k] === typeof PADRAO[k]) c[k] = g[k]
+    })
+  }
+  c.seq = (g && g.seq) || 0
   return c
 }
 
 export function gravar(c) {
+  c.seq = (c.seq || 0) + 1
+  const o = { seq: c.seq }
+  Object.keys(PADRAO).forEach((k) => { o[k] = c[k] })
+  const s = JSON.stringify(o)
+  const i = c.seq % 2
+  // confere a copia nova antes de atualizar a outra: sempre resta uma boa
+  escrever(COPIAS[i], s, 256)
+  const r = lerJson(COPIAS[i])
+  if (r && r.seq === c.seq) escrever(COPIAS[1 - i], s, 256)
+}
+
+export function lerUltimo() {
   try {
-    writeFileSync({ path: ARQUIVO, data: JSON.stringify(c), options: { encoding: 'utf8' } })
-  } catch (e) {}
+    return String(readFileSync({ path: ULTIMO, options: utf8 }) || '').replace(/[\0\s]+$/, '')
+  } catch (e) {
+    return ''
+  }
+}
+
+export function gravarUltimo(s) {
+  escrever(ULTIMO, s, 16)
 }
 
 // Silencio vai da hora "de" (inclusive) ate a hora "ate" (exclusive): 22 a 6 cala 22h..5h e volta a tocar as 6h
