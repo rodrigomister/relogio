@@ -40,6 +40,26 @@ for i in range(15):
     # LCD nunca veda 100%: o segmento escurece, mas deixa passar um pouco da cor
     if i: m=seg[i-1][...,None]; a=a*(1-m)+(rgb*.27+np.array([13,13,13]))*m
     salvar(a,f'barra{i:02d}.png')
+# de 30 a 60 s as cores voltam, da esquerda para a direita: n acesos, resto escuro
+esc=a.copy(); a=esc.copy()
+for i in range(14):
+    if i: m=seg[i-1][...,None]; a=a*(1-m)+rgb*m
+    salvar(a,f'volta{i:02d}.png')
+# octogono SEC 1/10: 10 segmentos de 36 graus. 5 s apagando e 5 s acendendo, um a cada meio segundo, a partir do .00
+Q=8; x0,y0=115,145; N=200*Q
+def pol(pts,f=0):
+    k=Image.new('L',(N,N)); ImageDraw.Draw(k).polygon([(x/6*Q,y/6*Q) for x,y in pts],fill=255); return np.asarray(k)>0
+fora=pol([(292,92),(916,92),(1115,292),(1115,914),(912,1107),(292,1107),(93,912),(93,292)]); dentro=pol([(365, 212), (877, 212), (1000, 335), (1000, 843), (877, 966), (365, 966), (242, 843), (242, 335)])
+vy,vx=np.mgrid[:N,:N]; cx,cy=604/6*Q,599/6*Q; tt=np.degrees(np.arctan2(vx-cx,cy-vy))%360; dist=np.hypot(vx-cx,vy-cy)
+b=np.round(tt/36)*36; fio=dist*np.abs(np.sin(np.radians(tt-b)))<1.15*Q; anel=fora&~dentro
+red=lambda k:np.asarray(Image.fromarray((k*255).astype('uint8')).resize((200,200),Image.LANCZOS)).astype(float)/255
+cel=[red(anel&~fio&(np.floor(tt/36)==i)) for i in range(10)]; AN=red(anel)
+gr=np.random.default_rng(3).normal(0,1.3,(200,200))[...,None]; prof=nd.gaussian_filter(anel.astype(float),2*Q)[::Q,::Q][...,None]
+aceso=np.array([196,206,190])*(.72+.3*np.clip((prof-.45)/.4,0,1))+gr; apagado=aceso*.15+np.array([10,11,11]); base=rgb.copy()
+for n in range(20):
+    lit=[(i>=n) if n<10 else (i<n-10) for i in range(10)]; z=base[y0:y0+200,x0:x0+200].copy(); z=z*(1-AN[...,None])+np.array([9,9,9])*AN[...,None]
+    for i in range(10): z=z*(1-cel[i][...,None])+(aceso if lit[i] else apagado)*cel[i][...,None]
+    b2=base.copy(); b2[y0:y0+200,x0:x0+200]=z; salvar(b2,f'oct{n:02d}.png')
 r=np.array(Image.open('aro.png').convert('RGBA')); z=r[166:182,96:108]; k=z[...,:3].mean(2)>40; z[k&(z[...,3]>0),:3]=(8,8,8); Image.fromarray(r).save('aro_limpo.png')
 S=Image.new('RGB',(1500,1250))
 for i,n in enumerate(('barra00.png','barra07.png','barra12.png','barra14.png')):
